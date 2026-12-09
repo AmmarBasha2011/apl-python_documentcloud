@@ -1,20 +1,20 @@
 {
-  "name": "python_documentcloud",
-  "package": "python-documentcloud",
-  "version": "1.0.0",
-  "title": "مكتبة python_documentcloud — مكتبة documentcloud للغة APL للغة APL",
-  "description": "مكتبة documentcloud للغة APL. كلمات عربية للغة APL تلف حزمة documentcloud.",
-  "entry": "python_documentcloud_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-documentcloud"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_documentcloud"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_documentcloud"
+ "name": "python_documentcloud",
+ "package": "python-documentcloud",
+ "version": "1.0.0",
+ "title": "مكتبة python_documentcloud للغة APL",
+ "description": "مكتبة documentcloud للغة APL. كلمات عربية للغة APL تلف حزمة documentcloud.",
+ "entry": "python_documentcloud_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-documentcloud"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_documentcloud"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_documentcloud"
 }
