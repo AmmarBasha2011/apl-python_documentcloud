@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة python_documentcloud للغة APL
 
 مكتبة documentcloud للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `documentcloud`.
